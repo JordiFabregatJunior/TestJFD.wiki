@@ -5,6 +5,6 @@ Normal
 
 ***
 * First line
-+ + [[2nd page to test]]
++ [[2nd page to test]]
 
 What is this sidebar?
