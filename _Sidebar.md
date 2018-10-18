@@ -5,6 +5,6 @@ Normal
 
 ***
 * First line
-+ Seconf line
++ + [[2nd page to test]]
 
 What is this sidebar?
